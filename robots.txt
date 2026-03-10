@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Allow: /api/
+
+Sitemap: https://cushion-match.com/sitemap.xml
+
+# 특정 봇 차단
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
